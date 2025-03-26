@@ -73,4 +73,3 @@ Repeats until a player wins or the game ends in a draw.
 ## **Final Steps**
 🔹 **Testing & Debugging**  
 🔹 **Code Optimization & Comments**  
-🔹 **Enhancing UI/UX (animations, AI improvements)**  
